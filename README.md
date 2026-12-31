@@ -24,9 +24,8 @@
 
 ## 📸 Ekran Görüntüleri
 
-
+<i>Mobil uygulama</i>
 <p align="center">
-  <i>Mobil uygulama</i>
    <br />
   <img width=40% alt="Ana Sayfa- avatar çerçeveli - zamanlı- karanlık" src="https://github.com/user-attachments/assets/589b285c-38bb-4773-89b4-6aa5533d91fd" />
   <img width=40% alt="Araç Bekle - Otobüs saatleri - avatar çerçeveli - zamansız - karanlık" src="https://github.com/user-attachments/assets/3009e869-761b-4add-a042-f101c39b0665" />
@@ -38,8 +37,8 @@
 
 <br />
 
- <p align="center">
   <i>Akıllı saat</i>
+ <p align="center">
   <br />
   <img width="187" height="223" alt="Apple Watch Series 10 42mm - 1" src="https://github.com/user-attachments/assets/5d0b1a1f-ac76-47e3-8794-5b572140df4b" />
   <img width="187" height="223" alt="Apple Watch Series 10 42mm - 4" src="https://github.com/user-attachments/assets/98509fcb-c210-4ae0-8867-abb1d883ee86" />
