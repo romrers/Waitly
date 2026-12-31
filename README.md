@@ -3,8 +3,7 @@
 <p align="center">
   <i>Toplu taşıma beklemeyi katlanılabilir hale getirmeyi amaçlayan oyunlaştırma projesi prototipi</i>
 </p>
-
----
+<br />
 
 ## 📖 Proje Hakkında
 **Waitly**, toplu taşıma araçlarında yaşanan gecikme problemini daha katlanılabilir hale getirmeyi hedefleyen bir oyunlaştırma projesidir. Kullanıcılar binmek istediği toplu taşıma aracını ve sefer saatini uygulama içinden seçerek bir sayaç oluşturur. Araç geciktiğinde sayaç çalışmaya başlar ve kullanıcı araç gelene kadar geçen süreye bağlı olarak artan puan kazanır, kazanılan puanlar toplu taşıma biletleriyle ve profil özelleştirme imkanı sunan kozmetik eşyalarla takas edilebilir.
@@ -20,21 +19,20 @@
 - **Tasarım & Prototipleme:** Figma, Aseprite
 - **Yaklaşım:** Oyunlaştırma (Gamification)
 
+<br />
+<br />
+
 ## 📸 Ekran Görüntüleri
 
 
 <p align="center">
-<img width=40% alt="Ana Sayfa- avatar çerçeveli - zamanlı- karanlık" src="https://github.com/user-attachments/assets/589b285c-38bb-4773-89b4-6aa5533d91fd" />
-<img width=40% alt="Araç Bekle - Otobüs saatleri - avatar çerçeveli - zamansız - karanlık" src="https://github.com/user-attachments/assets/3009e869-761b-4add-a042-f101c39b0665" />
-<img width=40% alt="Bilet Mağazası - düz - zamansız - karanlık" src="https://github.com/user-attachments/assets/946222d4-25ef-4263-9f27-464f555f39a2" />
-<img width=40% alt="Kozmetik Mağazası - düz - zamansız - karanlık" src="https://github.com/user-attachments/assets/24086214-4c6a-4f7d-b5d4-8512739e341e" />
-
-
-
-
+  <img width=40% alt="Ana Sayfa- avatar çerçeveli - zamanlı- karanlık" src="https://github.com/user-attachments/assets/589b285c-38bb-4773-89b4-6aa5533d91fd" />
+  <img width=40% alt="Araç Bekle - Otobüs saatleri - avatar çerçeveli - zamansız - karanlık" src="https://github.com/user-attachments/assets/3009e869-761b-4add-a042-f101c39b0665" />
+  <img width=40% alt="Bilet Mağazası - düz - zamansız - karanlık" src="https://github.com/user-attachments/assets/946222d4-25ef-4263-9f27-464f555f39a2" />
+  <img width=40% alt="Kozmetik Mağazası - düz - zamansız - karanlık" src="https://github.com/user-attachments/assets/24086214-4c6a-4f7d-b5d4-8512739e341e" />
 </p>
 
----
+<br />
 
 ## 🎨 Prototipi İncelemek İçin
 
