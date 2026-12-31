@@ -36,8 +36,6 @@
 
 ---
 
-## 🎨 Prototipi İncele
-
-Uygulamanın güncel tasarımına ve ekran akışlarına Figma üzerinden ulaşabilirsin.
+## 🎨 Prototipi İncelemek İçin
 
 [![View on Figma](https://img.shields.io/badge/View%20on-Figma-F24E1E?style=flat&logo=figma&logoColor=white)](https://www.figma.com/design/Y0EfaKzC5L8L38zw7ELOKO/waitly-v.0.1?node-id=0-1&t=uzKEcWudlrcD7bRA-1)
